@@ -1,3 +1,4 @@
+-- Wie verändert sich der mittlere Preis mit der Menge an Wind- und Solarstrom?
 SELECT
     CASE
         WHEN e.wind_onshore_mwh + e.wind_offshore_mwh + e.photovoltaik_mwh < 10000 THEN '1 wenig'
