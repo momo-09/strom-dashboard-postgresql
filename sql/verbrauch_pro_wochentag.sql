@@ -4,4 +4,4 @@ SELECT
     ROUND(AVG(netzlast_mwh), 2) AS mittlere_netzlast
 FROM verbrauch
 GROUP BY wochentag
-ORDER BY wochentag
+ORDER BY wochentag;
